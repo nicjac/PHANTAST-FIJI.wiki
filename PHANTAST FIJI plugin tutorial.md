@@ -1,6 +1,6 @@
 # PHANTAST FIJI plugin tutorial
 
-[http://fiji.sc/Fiji FIJI] (Fiji Is Just ImageJ) is a distribution of ImageJ containing additional libraries and plugins focused on life science research. 
+[FIJI](http://fiji.sc/Fiji) (Fiji Is Just ImageJ) is a distribution of ImageJ containing additional libraries and plugins focused on life science research. 
 
 This page aims at getting you started with the PHANTAST plugin for FIJI. It contains detailed instructions as well as videos. If you still have questions, do not hesitate to let us know!
 
