@@ -1,5 +1,3 @@
-# How to cite PHANTAST
-
 If you found PHANTAST useful for your research, please cite the original paper where it was first described:
 
 Jaccard, N. et al. **Automated method for the rapid and precise estimation of adherent cell culture characteristics from phase contrast microscopy images.** Biotechnol. Bioeng. 111, 504–17 (2014).
