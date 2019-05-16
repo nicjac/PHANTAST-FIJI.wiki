@@ -4,7 +4,7 @@
 
 This page aims at getting you started with the PHANTAST plugin for FIJI. It contains detailed instructions as well as videos. If you still have questions, do not hesitate to let us know!
 
-  * [FIJIPlugin#Getting_started Getting started]
+  * [Getting started](#getting-started)
   * Use of PHANTAST output
   * Batch processing for confluency determination
 
@@ -13,9 +13,9 @@ This page aims at getting you started with the PHANTAST plugin for FIJI. It cont
 
 This short tutorial will walk you through the installation of the plugin and how to process images. See the video below for a more detailed tutorial.
 
-  * [http://fiji.sc/Downloads Download] the most recent version of FIJI for your operating system 
-  * [Downloads Download] the PHANTAST plugin for FIJI
-  * Install the plugin by dragging and dropping the .jar files onto the FIJI command bar (for more information on plugin installation, see the [http://fiji.sc/Installing_3rd_party_plugins FIJI documentation])
+  * [Download](http://fiji.sc/Downloads) the most recent version of FIJI for your operating system 
+  * [Download](https://github.com/nicjac/PHANTAST-FIJI/releases) the PHANTAST plugin for FIJI
+  * Install the plugin by dragging and dropping the .jar files onto the FIJI command bar (for more information on plugin installation, see the [FIJI documentation](http://fiji.sc/Installing_3rd_party_plugins))
   * Re-start FIJI or use the Help -> Refresh Menus command
   * Open a phase contrast microscopy image
   * Convert it to a 32-bits representation by using the Image -> Type -> 32-bit command
@@ -23,7 +23,8 @@ This short tutorial will walk you through the installation of the plugin and how
   
 This procedure is demonstrated in the following video:
 
-<wiki:video url="http://www.youtube.com/watch?v=2SVW2deWmok"/>
+[![PHANTAST Procedure Video](http://img.youtube.com/vi/2SVW2deWmok/0.jpg)](http://www.youtube.com/watch?v=2SVW2deWmok)
+
 
 ## Processing a large number of images for confluency determination
 
